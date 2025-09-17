@@ -79,7 +79,7 @@ a2ensite default ssl
 #Řešení:
 
 iptables -F
-#Nastaven9 defaultn9 politikz na DROP
+#Nastavení defaultní politiky na DROP
 iptables -P INPUT DROP
 iptables -P OUTPUT DROP
 
@@ -137,5 +137,5 @@ apt install isc-dhcp-server
 #Řešení
 apt install nfs-kernel-server
 
-#Konfigura4n9 soubor /etc/exports
+#Konfigurační soubor /etc/exports
 #/var/www/html      192.168.62.0/24 (rw,sync,no_subtree_check,no_root_squash)
